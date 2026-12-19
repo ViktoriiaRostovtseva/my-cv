@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viktoriia Rostovtseva — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Fraunces:opsz,wght@9..144,560;9..144,640&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css?v=5" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <nav class="navbar navbar-expand-lg site-nav fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Viktoriia Rostovtseva</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open sections">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Interests</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <p class="kicker">BSc Computing with AI and Machine Learning</p>
+          <h1 class="display-name">Viktoriia Rostovtseva</h1>
+          <p class="hero-copy">Fourth-year student at TU Dublin, graduating in 2027. Software engineering intern at IBM Ireland on Maximo Application Suite, working on DevOps for an AI service on OpenShift, and on RAG, OCR, and LLM evaluation.</p>
+          <p class="mt-4">
+            <a class="btn btn-dark me-2" href="#projects">See the work</a>
+            <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">Contact details</button>
+          </p>
+        </div>
+        <div class="col-lg-5">
+          <div class="portrait">
+            <img src="images/viktoriia.jpg" alt="Viktoriia Rostovtseva">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-block" id="about">
+      <div class="container">
+        <p class="kicker">01 — About</p>
+        <h2>About me</h2>
+        <div class="panel about-panel">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <p class="mb-0">I am in the fourth year of Computing with Artificial Intelligence and Machine Learning at TU Dublin, graduating in 2027. At IBM Ireland I worked on Maximo Application Suite, first on DevOps for the AI Service on OpenShift, then on RAG, OCR, and LLM evaluation.</p>
+            </div>
+            <div class="col-lg-5">
+              <p class="mb-0">I am looking to build on Python, Java, SQL, Kubernetes, and Ansible in a software development role. I live in Raheny, Dublin 5.</p>
+            </div>
+          </div>
+          <div class="about-facts">
+            <div class="fact"><strong>Location</strong>Dublin 5, Raheny</div>
+            <div class="fact"><strong>Discipline</strong>Computing with AI / ML</div>
+            <div class="fact"><strong>Graduating</strong>2027</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block pt-0" id="education">
+      <div class="container">
+        <p class="kicker">02 — Education</p>
+        <h2>Education and modules</h2>
+        <p class="text-secondary">TU Dublin, Computing with Artificial Intelligence and Machine Learning, 2024 to 2027. Earlier study was at Rathmines College. Year 2 module grades are from the transcript, and each of those modules was a pass. Year 3 is listed without letter grades. Year 4 is still in progress.</p>
+        <div class="accordion" id="edu">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#year4">Year 4 — 2026/27</button>
+            </h3>
+            <div id="year4" class="accordion-collapse collapse show" data-bs-parent="#edu">
+              <div class="accordion-body p-0">
+                <table class="table module-table mb-0">
+                  <thead><tr><th>Module</th><th>Code</th><th>Result</th></tr></thead>
+                  <tbody>
+                    <tr><td>Final Project AI/ML</td><td>PROJ H4026</td><td>In progress</td></tr>
+                    <tr><td>Data Visualisation</td><td>IMDE H4001</td><td>In progress</td></tr>
+                    <tr><td>Deep Learning and MLOps</td><td>COMP H4007</td><td>In progress</td></tr>
+                    <tr><td>Applied Machine Learning</td><td>APML H4000</td><td>In progress</td></tr>
+                    <tr><td>Language Models and NLP Applications</td><td>COMP H4005</td><td>In progress</td></tr>
+                    <tr><td>Ethics and IT/Data Governance</td><td>ETHC H4003</td><td>In progress</td></tr>
+                    <tr><td>Enterprise Performance Architecture</td><td>ENAP H4002</td><td>In progress</td></tr>
+                    <tr><td>Social Media Analysis</td><td>COIS H4001</td><td>In progress</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year3">Year 3 — 2025/26</button>
+            </h3>
+            <div id="year3" class="accordion-collapse collapse" data-bs-parent="#edu">
+              <div class="accordion-body p-0">
+                <table class="table module-table mb-0">
+                  <thead><tr><th>Module</th><th>Code</th><th>Result</th></tr></thead>
+                  <tbody>
+                    <tr><td>Experiential Learning — IBM Ireland</td><td>EXLE H3035</td><td>Completed</td></tr>
+                    <tr><td>AI: Theory to Practice</td><td>COMP H3004</td><td>Completed</td></tr>
+                    <tr><td>Operating Systems</td><td>OPSY H3003</td><td>Completed</td></tr>
+                    <tr><td>Big Data Technologies</td><td>DBAS H3001</td><td>Completed</td></tr>
+                    <tr><td>Server-side Web Development</td><td>WEBD H3001</td><td>Completed</td></tr>
+                    <tr><td>Digital Transformation</td><td>CRDD H1200</td><td>Completed</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year2">Year 2 — 2024/25</button>
+            </h3>
+            <div id="year2" class="accordion-collapse collapse" data-bs-parent="#edu">
+              <div class="accordion-body p-0">
+                <table class="table module-table mb-0">
+                  <thead><tr><th>Module</th><th>Code</th><th>Grade</th></tr></thead>
+                  <tbody>
+                    <tr><td>Management Science</td><td>MNSC H2001</td><td>A · Pass</td></tr>
+                    <tr><td>Database Admin and Analysis</td><td>DATA H2001</td><td>A · Pass</td></tr>
+                    <tr><td>Discrete Mathematics 2</td><td>MATH H2030</td><td>A · Pass</td></tr>
+                    <tr><td>Software Development 4</td><td>SWDV H2002</td><td>B · Pass</td></tr>
+                    <tr><td>Software Development 3</td><td>SWDV H2001</td><td>B · Pass</td></tr>
+                    <tr><td>Routing and Switching Essentials</td><td>NETW H2004</td><td>B · Pass</td></tr>
+                    <tr><td>Network Fundamentals</td><td>NETW H2003</td><td>B · Pass</td></tr>
+                    <tr><td>Software Quality Assurance and Testing</td><td>SOEN H2001</td><td>B · Pass</td></tr>
+                    <tr><td>Advanced Database Technologies</td><td>DBAS H2001</td><td>B · Pass</td></tr>
+                    <tr><td>Project</td><td>PROJ H2030</td><td>B− · Pass</td></tr>
+                    <tr><td>Information Security</td><td>SRTY H2001</td><td>B− · Pass</td></tr>
+                    <tr><td>Client Side Web Development</td><td>WEBD H2001</td><td>C · Pass</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#earlier">Earlier study</button>
+            </h3>
+            <div id="earlier" class="accordion-collapse collapse" data-bs-parent="#edu">
+              <div class="accordion-body">
+                <p><strong>Iventure</strong> · TU Dublin · 2024–2025</p>
+                <p><strong>Advanced Software Development, Level 6</strong> · Rathmines College · 2023–2024</p>
+                <p><strong>Certificate in TensorFlow for AI, Machine Learning and Deep Learning</strong> · Coursera · 2023<br><a href="https://coursera.org/share/748bc82e57728454e370eda89409cef4">coursera.org/share/748bc82e57728454e370eda89409cef4</a></p>
+                <p class="mb-0"><strong>English and Business, Level 5</strong> · Rathmines College · 2022–2023</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block pt-0" id="projects">
+      <div class="container">
+        <p class="kicker">03 — Projects</p>
+        <h2>Second, third and fourth year</h2>
+        <div class="filter-bar btn-group mb-3" role="group" aria-label="Filter projects by year">
+          <button class="btn btn-outline-dark active" type="button" data-year="all">All years</button>
+          <button class="btn btn-outline-dark" type="button" data-year="4">Year 4</button>
+          <button class="btn btn-outline-dark" type="button" data-year="3">Year 3</button>
+          <button class="btn btn-outline-dark" type="button" data-year="2">Year 2</button>
+        </div>
+        <p class="count-line" id="project-count" aria-live="polite"></p>
+        <div class="row g-3" id="project-list"></div>
+      </div>
+      <div class="work-overlay" id="work-overlay" hidden>
+        <div class="work-overlay-backdrop" data-close></div>
+        <div class="work-overlay-panel" role="dialog" aria-modal="true" aria-labelledby="work-overlay-title">
+          <button class="work-overlay-close" type="button" data-close>Close</button>
+          <p class="kicker mb-2" id="work-overlay-year"></p>
+          <h3 id="work-overlay-title"></h3>
+          <p class="mb-0" id="work-overlay-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block pt-0" id="experience">
+      <div class="container">
+        <p class="kicker">04 — Experience</p>
+        <h2>Work experience</h2>
+        <div class="panel p-4">
+          <div class="timeline-item">
+            <span class="badge text-bg-dark">January 2026 — October 2026</span>
+            <h3 class="h4 mt-3">Software engineering intern, Maximo Application Suite</h3>
+            <p class="mb-1"><strong>IBM Ireland</strong> — January to July on MAS AI Service DevOps. From July on Maximo RAG and AI.</p>
+            <p>I built Molecule tests for AI Service on OpenShift, covering operator installation, API Broker health, certificates, database setup, and model creation. I worked on the Ansible deployment, including secrets, storage configuration, and readiness checks, and supported the move from MinIO to IBM Cloud Object Storage, AWS S3, and ODF/Ceph. I created a Jenkins pipeline and shell scripts to run automated tests across OpenShift environments, including Quick Burn, TechZone, and IVT.</p>
+            <p class="mb-0">On the Maximo RAG team I worked on the ALMRaG lease-document pipeline: document quality scoring, Chroma vector search, Granite embeddings, and prompt rules for extracting fields from documents. I tested OCR for scanned and unstructured documents, evaluated IBM Granite 4.1 for structured extraction, and contributed to VAREX-Bench, a benchmark of LLM extraction from government forms.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="badge text-bg-dark">July 2023 — August 2024</span>
+            <h3 class="h4 mt-3">Catering, Romayos</h3>
+            <p class="mb-0">Customer service in person and over the phone: orders, inquiries, and special requests. I checked orders, kept delivery on time, and worked with kitchen staff and management when something needed fixing.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="badge text-bg-dark">June 2020 — March 2022</span>
+            <h3 class="h4 mt-3">IT support trainer, KyivStar</h3>
+            <p class="mb-0">I trained interns to set up and operate mobile and home networks, including devices, routers, switches, and the path to servers and internet towers. I found and fixed problems in physical and technical connections.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="badge text-bg-dark">September 2019 — May 2020</span>
+            <h3 class="h4 mt-3">Maths tutor, Buki</h3>
+            <p class="mb-0">I tutored middle and high school students in number work, functions, equations, geometry, trigonometry, exponential and logarithmic functions, and calculus.</p>
+          </div>
+          <div class="row g-3 mt-2">
+            <div class="col-6 col-md-3"><div class="stat"><b data-count="7">0</b>Molecule test suites</div></div>
+            <div class="col-6 col-md-3"><div class="stat"><b data-count="11">0</b>Ansible install stages</div></div>
+            <div class="col-6 col-md-3"><div class="stat"><b data-count="20">0</b>Models in the benchmark</div></div>
+            <div class="col-6 col-md-3"><div class="stat"><b data-count="1777">0</b>Forms in that benchmark</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block pt-0" id="skills">
+      <div class="container">
+        <p class="kicker">05 — Skills</p>
+        <h2>Skills</h2>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <h3 class="h5">Software</h3>
+            <p>Python, Django, Java, SQL, JavaScript, HTML, CSS, Visual Basic</p>
+            <h3 class="h5">Tools</h3>
+            <p>VS Code, GitHub, Docker, Kubernetes, OpenShift, Ansible, Jenkins, Linux, Azure, Oracle, Colab, Microsoft Office</p>
+            <h3 class="h5">Mathematics and networking</h3>
+            <p class="mb-0">Algebra, geometry, and discrete maths. Cisco Packet Tracer.</p>
+          </div>
+          <div class="col-lg-5">
+            <ul class="list-group">
+              <li class="list-group-item"><strong>Personal qualities.</strong> Analytical thinking, adaptability, fast learning, communication, problem solving, empathy.</li>
+              <li class="list-group-item"><strong>Business.</strong> Accounting with Sage, administration, customer service.</li>
+              <li class="list-group-item"><strong>IBM.</strong> Kubernetes, OpenShift, Ansible, Jenkins, and evaluation of Granite 4.1.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block pt-0" id="contact">
+      <div class="container">
+        <p class="kicker">06 — Contact</p>
+        <h2>Contact me</h2>
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="panel p-4 h-100">
+              <p>I am based in Raheny, Dublin 5, and graduating in 2027. The best way to reach me is email.</p>
+              <p class="mb-1"><strong>Email</strong><br>rostovtseva.viktoriia@gmail.com</p>
+              <p class="mb-1"><strong>Phone</strong><br>085 289 8284</p>
+              <p class="mb-1"><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/in/viktoriia-rostovtseva-bb5734262">linkedin.com/in/viktoriia-rostovtseva-bb5734262</a></p>
+              <p class="mb-1"><strong>College</strong><br>TU Dublin</p>
+              <p class="mb-3"><strong>Looking for</strong><br>A software development role, building on Python, Java, SQL, Kubernetes, and Ansible.</p>
+              <button class="btn btn-dark" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">Open contact card</button>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <form class="panel p-4 contact-grid" id="contact-form">
+              <div class="mb-3">
+                <label for="name">Name</label>
+                <input class="form-control" id="name" name="name" autocomplete="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email">Email</label>
+                <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="message">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+              </div>
+              <button class="btn btn-dark" type="submit">Check message</button>
+              <p id="form-status" class="mt-3 mb-0" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block hobbies" id="hobbies">
+      <div class="container">
+        <p class="kicker">07 — Interests</p>
+        <h2>Hobbies and interests</h2>
+        <div class="row g-3">
+          <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="h5">Volleyball</h3><p class="mb-0">I play, referee, and coach. I also help run the club.</p></div></div></div>
+          <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="h5">Cycling</h3><p class="mb-0">I like cycling.</p></div></div></div>
+          <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="h5">Swimming</h3><p class="mb-0">I swim.</p></div></div></div>
+          <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="h5">Reading</h3><p class="mb-0">I read when I want a quiet hour that is not another screen.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Viktoriia Rostovtseva · x00230016 · TU Dublin · Data Visualisation CA2</div>
+  </footer>
+
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="contactTitle">Contact Viktoriia Rostovtseva</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-2"><strong>Email</strong><br><a href="mailto:rostovtseva.viktoriia@gmail.com">rostovtseva.viktoriia@gmail.com</a></p>
+          <p class="mb-2"><strong>Phone</strong><br><a href="tel:+353852898284">085 289 8284</a></p>
+          <p class="mb-2"><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/in/viktoriia-rostovtseva-bb5734262">viktoriia-rostovtseva-bb5734262</a></p>
+          <p class="mb-2"><strong>Programme</strong><br>BSc Computing with Artificial Intelligence and Machine Learning, TU Dublin</p>
+          <p class="mb-0"><strong>Location</strong><br>Dublin 5, Raheny. Graduating in 2027.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">Close</button>
+          <a class="btn btn-dark" href="mailto:rostovtseva.viktoriia@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>

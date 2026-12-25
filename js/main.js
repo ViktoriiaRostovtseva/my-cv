@@ -153,7 +153,7 @@ bars.forEach((bar) => barObserver.observe(bar));
 
 const form = document.querySelector("#contact-form");
 const status = document.querySelector("#form-status");
-form.addEventListener("submit", (event) => {
+form.addEventListener("submit", async (event) => {
   event.preventDefault();
   const name = form.elements.namedItem("name").value.trim();
   const email = form.elements.namedItem("email").value.trim();
@@ -174,11 +174,50 @@ form.addEventListener("submit", (event) => {
     status.className = "text-danger";
     return;
   }
-  const subject = encodeURIComponent(`Message from ${name}`);
-  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
-  window.location.href = `mailto:rostovtseva.viktoriia@gmail.com?subject=${subject}&body=${body}`;
-  status.textContent = "Your email app should open with the message ready to send to me.";
-  status.className = "text-success";
+
+  const button = form.querySelector("button[type='submit']");
+  button.disabled = true;
+  status.textContent = "Sending…";
+  status.className = "";
+
+  try {
+    const response = await fetch("https://formsubmit.co/ajax/rostovtseva.viktoriia@gmail.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: JSON.stringify({
+        name,
+        email,
+        message,
+        _subject: `Portfolio message from ${name}`,
+        _replyto: email,
+        _template: "table",
+        _captcha: "false",
+        _honey: form.elements.namedItem("_honey").value
+      })
+    });
+    const data = await response.json();
+    const sent = data.success === true || data.success === "true";
+    if (!response.ok || !sent) {
+      const detail = String(data.message || "");
+      if (detail.toLowerCase().includes("activation")) {
+        status.textContent = "The message was received, but the form still needs email confirmation before it can be delivered.";
+        status.className = "text-danger";
+        return;
+      }
+      throw new Error(detail || "Send failed");
+    }
+    status.textContent = "Thanks. Your message was sent. I will reply by email.";
+    status.className = "text-success";
+    form.reset();
+  } catch (error) {
+    status.textContent = "The message could not be sent. Please email rostovtseva.viktoriia@gmail.com.";
+    status.className = "text-danger";
+  } finally {
+    button.disabled = false;
+  }
 });
 
 const sections = [...document.querySelectorAll("main section")];

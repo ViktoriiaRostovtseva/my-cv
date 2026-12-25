@@ -159,14 +159,26 @@ form.addEventListener("submit", (event) => {
   const email = form.elements.namedItem("email").value.trim();
   const message = form.elements.namedItem("message").value.trim();
   const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  if (!name || !emailOk || message.length < 12) {
-    status.textContent = "Add a name, a real email address, and a message of at least a few words.";
+  if (!name) {
+    status.textContent = "Add your name.";
     status.className = "text-danger";
     return;
   }
-  status.textContent = `Thanks, ${name}. This page does not send mail. Write to rostovtseva.viktoriia@gmail.com and include the note you just drafted.`;
+  if (!emailOk) {
+    status.textContent = "Add a real email address.";
+    status.className = "text-danger";
+    return;
+  }
+  if (!message) {
+    status.textContent = "Write a message.";
+    status.className = "text-danger";
+    return;
+  }
+  const subject = encodeURIComponent(`Message from ${name}`);
+  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+  window.location.href = `mailto:rostovtseva.viktoriia@gmail.com?subject=${subject}&body=${body}`;
+  status.textContent = "Your email app should open with the message ready to send to me.";
   status.className = "text-success";
-  form.reset();
 });
 
 const sections = [...document.querySelectorAll("main section")];
